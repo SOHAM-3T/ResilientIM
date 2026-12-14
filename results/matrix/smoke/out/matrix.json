@@ -1,0 +1,2912 @@
+[
+  {
+    "algorithm": "random",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.001213100000313716,
+    "runtime_seconds_total": 0.015841999999793188,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "degree",
+    "seeds": [
+      4
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 1.2,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.1,
+      "1": 0.3
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.06666666666666667,
+      "1": 0.3333333333333333
+    },
+    "welfare_estimate_rr": 1.5222612188617115,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.3978952727983707
+      },
+      {
+        "samples": 5,
+        "influence": 1.2,
+        "welfare": 1.6094379124341003
+      },
+      {
+        "samples": 10,
+        "influence": 1.2,
+        "welfare": 1.5222612188617115
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0012028000001009787,
+    "runtime_seconds_total": 0.017079000000194355,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_global_rr",
+    "seeds": [
+      1
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 1.8,
+    "influence_validation_mc": 1.0,
+    "community_coverage_rr": {
+      "0": 0.5,
+      "1": 0.0
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.1989476363991853,
+    "welfare_validation_mc_plugin": 1.01844096363052,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.16666666666666666,
+    "coverage_imbalance_validation": 0.3333333333333333,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 1.416606672028108
+      },
+      {
+        "samples": 10,
+        "influence": 1.8,
+        "welfare": 1.1989476363991853
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011218999998163781,
+    "runtime_seconds_total": 0.018223000000034517,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_welfare",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011128000005555805,
+    "runtime_seconds_total": 0.01935680000042339,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "feasibility_first",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.001086100000065926,
+    "runtime_seconds_total": 0.020464000000174565,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.390625,
+        "1": 0.171875
+      },
+      "welfare_estimate": 1.8331311614699604,
+      "welfare_lower": 0.7066860678439941,
+      "welfare_upper": 2.408249462870611,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.7066860678439941,
+          "welfare_upper": 2.408249462870611,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5006
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_monte_carlo",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011636999997790554,
+    "runtime_seconds_total": 0.04624469999998837,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011114999997516861,
+    "runtime_seconds_total": 0.04737750000003871,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011178000004292699,
+    "runtime_seconds_total": 0.04851630000030127,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.375,
+        "1": 0.21875
+      },
+      "welfare_estimate": 1.9109123687549987,
+      "welfare_lower": 0.667143937266101,
+      "welfare_upper": 2.4453740097991403,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.667143937266101,
+          "welfare_upper": 2.4453740097991403,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5009
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas_fixed",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.6,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.4420898938241218,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.3333333333333333,
+    "coverage_std_validation": 0.13333333333333333,
+    "coverage_imbalance_validation": 0.26666666666666666,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.6,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0008809000000837841,
+    "runtime_seconds_total": 0.07318190000023606,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.34375,
+        "1": 0.125
+      },
+      "welfare_estimate": 1.6582280766035324,
+      "welfare_lower": 0.577226994020499,
+      "welfare_upper": 2.3181953094256764,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.577226994020499,
+          "welfare_upper": 2.3181953094256764,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5010
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 206743,
+    "community_count": 2
+  },
+  {
+    "algorithm": "random",
+    "seeds": [
+      0,
+      5
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.8,
+    "influence_validation_mc": 2.6,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.5
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.5333333333333333
+    },
+    "welfare_estimate_rr": 2.0036665926162356,
+    "welfare_validation_mc_plugin": 2.2468088500411723,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.3333333333333333,
+    "max_community_coverage_validation": 0.5333333333333333,
+    "coverage_std_validation": 0.1,
+    "coverage_imbalance_validation": 0.2,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 6.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 3.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.2,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.8,
+        "welfare": 2.0036665926162356
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0011663000004773494,
+    "runtime_seconds_total": 0.04254219999984343,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "degree",
+    "seeds": [
+      0,
+      4
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.8,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.3,
+      "1": 0.3
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.39999999999999997
+    },
+    "welfare_estimate_rr": 1.9459101490553132,
+    "welfare_validation_mc_plugin": 2.11705325229863,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.3333333333333333,
+    "max_community_coverage_validation": 0.39999999999999997,
+    "coverage_std_validation": 0.033333333333333326,
+    "coverage_imbalance_validation": 0.06666666666666665,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.3978952727983707
+      },
+      {
+        "samples": 5,
+        "influence": 1.2,
+        "welfare": 1.6094379124341003
+      },
+      {
+        "samples": 10,
+        "influence": 1.8,
+        "welfare": 1.9459101490553132
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0014584999998987769,
+    "runtime_seconds_total": 0.04403089999959775,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_global_rr",
+    "seeds": [
+      1,
+      3
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 3.0,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3333333333333333,
+      "1": 0.39999999999999997
+    },
+    "welfare_estimate_rr": 2.3978952727983707,
+    "welfare_validation_mc_plugin": 2.11705325229863,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.3333333333333333,
+    "max_community_coverage_validation": 0.39999999999999997,
+    "coverage_std_validation": 0.033333333333333326,
+    "coverage_imbalance_validation": 0.06666666666666665,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.6990813507588767
+      },
+      {
+        "samples": 10,
+        "influence": 3.0,
+        "welfare": 2.3978952727983707
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.001611100000445731,
+    "runtime_seconds_total": 0.045675200000005134,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_welfare",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 2.4,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.7,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.6666666666666666,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.158744056768155,
+    "welfare_validation_mc_plugin": 1.7549428437063281,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.6666666666666666,
+    "coverage_std_validation": 0.3,
+    "coverage_imbalance_validation": 0.6,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.2213256282451583
+      },
+      {
+        "samples": 10,
+        "influence": 2.4,
+        "welfare": 2.158744056768155
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.001662399999986519,
+    "runtime_seconds_total": 0.04738110000016604,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "feasibility_first",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 2.4,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.7,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.6666666666666666,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.158744056768155,
+    "welfare_validation_mc_plugin": 1.7549428437063281,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.6666666666666666,
+    "coverage_std_validation": 0.3,
+    "coverage_imbalance_validation": 0.6,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.2213256282451583
+      },
+      {
+        "samples": 10,
+        "influence": 2.4,
+        "welfare": 2.158744056768155
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0018976999999722466,
+    "runtime_seconds_total": 0.049324499999784166,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.703125,
+        "1": 0.171875
+      },
+      "welfare_estimate": 2.101149683026204,
+      "welfare_lower": 1.1689660235179942,
+      "welfare_upper": 2.5983032744662977,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 1.1689660235179942,
+          "welfare_upper": 2.5983032744662977,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5006
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_monte_carlo",
+    "seeds": [
+      0,
+      2
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.8,
+    "influence_validation_mc": 2.4,
+    "community_coverage_rr": {
+      "0": 0.6,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.7333333333333334,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.0871936349478184,
+    "welfare_validation_mc_plugin": 1.7994165867145762,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.7333333333333334,
+    "coverage_std_validation": 0.33333333333333337,
+    "coverage_imbalance_validation": 0.6666666666666667,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 3.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.2,
+        "welfare": 1.9033312448851598
+      },
+      {
+        "samples": 10,
+        "influence": 1.8,
+        "welfare": 2.0871936349478184
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0005909000001338427,
+    "runtime_seconds_total": 0.06991190000007919,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 2.4,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.7,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.6666666666666666,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.158744056768155,
+    "welfare_validation_mc_plugin": 1.7549428437063281,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.6666666666666666,
+    "coverage_std_validation": 0.3,
+    "coverage_imbalance_validation": 0.6,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.2213256282451583
+      },
+      {
+        "samples": 10,
+        "influence": 2.4,
+        "welfare": 2.158744056768155
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.000636300000223855,
+    "runtime_seconds_total": 0.07056180000017775,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 2.4,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.7,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.6666666666666666,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.158744056768155,
+    "welfare_validation_mc_plugin": 1.7549428437063281,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.6666666666666666,
+    "coverage_std_validation": 0.3,
+    "coverage_imbalance_validation": 0.6,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.2213256282451583
+      },
+      {
+        "samples": 10,
+        "influence": 2.4,
+        "welfare": 2.158744056768155
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0006335999996736064,
+    "runtime_seconds_total": 0.07120750000012777,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.671875,
+        "1": 0.21875
+      },
+      "welfare_estimate": 2.175793781147869,
+      "welfare_lower": 1.137853076401533,
+      "welfare_upper": 2.6310586427187928,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 1.137853076401533,
+          "welfare_upper": 2.6310586427187928,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5009
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas_fixed",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 2.4,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.7,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.6666666666666666,
+      "1": 0.06666666666666667
+    },
+    "welfare_estimate_rr": 2.158744056768155,
+    "welfare_validation_mc_plugin": 1.7549428437063281,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.06666666666666667,
+    "max_community_coverage_validation": 0.6666666666666666,
+    "coverage_std_validation": 0.3,
+    "coverage_imbalance_validation": 0.6,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 3.044522437723423
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.7212088552608966
+      },
+      {
+        "samples": 5,
+        "influence": 2.4,
+        "welfare": 2.2213256282451583
+      },
+      {
+        "samples": 10,
+        "influence": 2.4,
+        "welfare": 2.158744056768155
+      }
+    ],
+    "network_nodes": 6,
+    "network_edges": 8,
+    "runtime_seconds": 0.0007095999999364722,
+    "runtime_seconds_total": 0.09473419999994803,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.6875,
+        "1": 0.125
+      },
+      "welfare_estimate": 1.9720030256405985,
+      "welfare_lower": 1.153651514795492,
+      "welfare_upper": 2.5362254172949377,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 1.153651514795492,
+          "welfare_upper": 2.5362254172949377,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5010
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 6,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 192912,
+    "community_count": 2
+  },
+  {
+    "algorithm": "random",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.001297300000260293,
+    "runtime_seconds_total": 0.02592629999981,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "degree",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0009030999999595224,
+    "runtime_seconds_total": 0.02684640000006766,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_global_rr",
+    "seeds": [
+      1
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 1.0,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.0
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.25,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 0.8047189562170501,
+    "welfare_validation_mc_plugin": 0.8958797346140275,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.25,
+    "coverage_std_validation": 0.125,
+    "coverage_imbalance_validation": 0.25,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 0.8047189562170501
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.00071010000010574,
+    "runtime_seconds_total": 0.027571399999942514,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_welfare",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0010928000001513283,
+    "runtime_seconds_total": 0.028685700000096404,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "feasibility_first",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.002025300000241259,
+    "runtime_seconds_total": 0.030741399999897112,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.296875,
+        "1": 0.0625
+      },
+      "welfare_estimate": 1.3739358476444408,
+      "welfare_lower": 0.4020738189642384,
+      "welfare_upper": 2.196798401493747,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.4020738189642384,
+          "welfare_upper": 2.196798401493747,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5006
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_monte_carlo",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.001147099999798229,
+    "runtime_seconds_total": 0.06270800000038435,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0010678999997253413,
+    "runtime_seconds_total": 0.0637960000003659,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0006307000003289431,
+    "runtime_seconds_total": 0.06444099999953323,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.328125,
+        "1": 0.046875
+      },
+      "welfare_estimate": 1.3423001528011624,
+      "welfare_lower": 0.5253742439163653,
+      "welfare_upper": 2.1999550974644277,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.5253742439163653,
+          "welfare_upper": 2.1999550974644277,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5009
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas_fixed",
+    "seeds": [
+      0
+    ],
+    "seed_count": 1,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 1.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.354025100551105,
+    "welfare_validation_mc_plugin": 0.9729550745276566,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 1,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.15,
+    "coverage_imbalance_validation": 0.3,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 0.8047189562170501
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 1.354025100551105
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0014765000005354523,
+    "runtime_seconds_total": 0.09557659999973112,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.296875,
+        "1": 0.03125
+      },
+      "welfare_estimate": 1.2112246474271269,
+      "welfare_lower": 0.4020738189642384,
+      "welfare_upper": 2.1497018404154353,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.4020738189642384,
+          "welfare_upper": 2.1497018404154353,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5010
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 191345,
+    "community_count": 2
+  },
+  {
+    "algorithm": "random",
+    "seeds": [
+      0,
+      7
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 0.8,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.2
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.25
+    },
+    "welfare_estimate_rr": 1.6094379124341003,
+    "welfare_validation_mc_plugin": 1.868834809141684,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.25,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.024999999999999994,
+    "coverage_imbalance_validation": 0.04999999999999999,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 8.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 2.3978952727983707
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 1.6094379124341003
+      },
+      {
+        "samples": 10,
+        "influence": 0.8,
+        "welfare": 1.6094379124341003
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0010001000000556814,
+    "runtime_seconds_total": 0.025815500000135216,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "degree",
+    "seeds": [
+      0,
+      3
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.4,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.5,
+      "1": 0.05
+    },
+    "welfare_estimate_rr": 1.6479184330021646,
+    "welfare_validation_mc_plugin": 1.545521226679158,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.05,
+    "max_community_coverage_validation": 0.5,
+    "coverage_std_validation": 0.225,
+    "coverage_imbalance_validation": 0.45,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.5222612188617115
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.6479184330021646
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.000785399999585934,
+    "runtime_seconds_total": 0.026618599999892467,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_global_rr",
+    "seeds": [
+      1,
+      2
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 3.2,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.6,
+      "1": 0.0
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.5,
+      "1": 0.05
+    },
+    "welfare_estimate_rr": 1.2824746787307684,
+    "welfare_validation_mc_plugin": 1.545521226679158,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.05,
+    "max_community_coverage_validation": 0.5,
+    "coverage_std_validation": 0.225,
+    "coverage_imbalance_validation": 0.45,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 5,
+        "influence": 4.8,
+        "welfare": 1.2824746787307684
+      },
+      {
+        "samples": 10,
+        "influence": 3.2,
+        "welfare": 1.2824746787307684
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.001349099999970349,
+    "runtime_seconds_total": 0.027988400000140246,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_welfare",
+    "seeds": [
+      0,
+      5
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 0.0,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.2,
+      "1": 0.5
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.3,
+      "1": 0.25
+    },
+    "welfare_estimate_rr": 2.0036665926162356,
+    "welfare_validation_mc_plugin": 1.868834809141684,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.25,
+    "max_community_coverage_validation": 0.3,
+    "coverage_std_validation": 0.024999999999999994,
+    "coverage_imbalance_validation": 0.04999999999999999,
+    "communities_coverage_ge_0_5_validation": 0,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 2.3978952727983707
+      },
+      {
+        "samples": 5,
+        "influence": 0.0,
+        "welfare": 2.0871936349478184
+      },
+      {
+        "samples": 10,
+        "influence": 0.0,
+        "welfare": 2.0036665926162356
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0015870999995968305,
+    "runtime_seconds_total": 0.02960480000001553,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "feasibility_first",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.4,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.55,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.6479184330021646,
+    "welfare_validation_mc_plugin": 1.2424533248940002,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.55,
+    "coverage_std_validation": 0.275,
+    "coverage_imbalance_validation": 0.55,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.6479184330021646
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.002775499999188469,
+    "runtime_seconds_total": 0.0324241999996957,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.53125,
+        "1": 0.0625
+      },
+      "welfare_estimate": 1.6320440838448744,
+      "welfare_lower": 0.9673733802432387,
+      "welfare_upper": 2.3659975023363433,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.9673733802432387,
+          "welfare_upper": 2.3659975023363433,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5006
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "greedy_monte_carlo",
+    "seeds": [
+      0,
+      2
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.4,
+    "community_coverage_rr": {
+      "0": 0.6,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.55,
+      "1": 0.05
+    },
+    "welfare_estimate_rr": 1.8317808230648231,
+    "welfare_validation_mc_plugin": 1.5890269151739729,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.05,
+    "max_community_coverage_validation": 0.55,
+    "coverage_std_validation": 0.25,
+    "coverage_imbalance_validation": 0.5,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 0.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 3.2,
+        "welfare": 1.2824746787307684
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.8317808230648231
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0025144999999611173,
+    "runtime_seconds_total": 0.0871196999996755,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.4,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.55,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.6479184330021646,
+    "welfare_validation_mc_plugin": 1.2424533248940002,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.55,
+    "coverage_std_validation": 0.275,
+    "coverage_imbalance_validation": 0.55,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.6479184330021646
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0028770999997504987,
+    "runtime_seconds_total": 0.09005329999945388,
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.4,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.55,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.6479184330021646,
+    "welfare_validation_mc_plugin": 1.2424533248940002,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.55,
+    "coverage_std_validation": 0.275,
+    "coverage_imbalance_validation": 0.55,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.6479184330021646
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0029625999995914754,
+    "runtime_seconds_total": 0.09307459999945422,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.546875,
+        "1": 0.046875
+      },
+      "welfare_estimate": 1.570541594026107,
+      "welfare_lower": 0.9894507248107737,
+      "welfare_upper": 2.352482734448033,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 0.9894507248107737,
+          "welfare_upper": 2.352482734448033,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5009
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  },
+  {
+    "algorithm": "hfpo_r_feas_fixed",
+    "seeds": [
+      0,
+      1
+    ],
+    "seed_count": 2,
+    "influence_estimate_rr": 1.6,
+    "influence_validation_mc": 2.2,
+    "community_coverage_rr": {
+      "0": 0.4,
+      "1": 0.1
+    },
+    "community_coverage_validation_mc": {
+      "0": 0.55,
+      "1": 0.0
+    },
+    "welfare_estimate_rr": 1.6479184330021646,
+    "welfare_validation_mc_plugin": 1.2424533248940002,
+    "point_feasible_rr": true,
+    "seed": 2,
+    "k": 2,
+    "tau": 0.1,
+    "min_community_coverage_validation": 0.0,
+    "max_community_coverage_validation": 0.55,
+    "coverage_std_validation": 0.275,
+    "coverage_imbalance_validation": 0.55,
+    "communities_coverage_ge_0_5_validation": 1,
+    "point_false_feasibility_validation": false,
+    "eta": 0.05,
+    "weights": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "rr_samples": 10,
+    "validation_trials": 5,
+    "probability_model": {
+      "name": "constant",
+      "seed": 2,
+      "weight_attribute": "raw_weight"
+    },
+    "rr_convergence": [
+      {
+        "samples": 1,
+        "influence": 0.0,
+        "welfare": 0.0
+      },
+      {
+        "samples": 2,
+        "influence": 4.0,
+        "welfare": 1.1989476363991853
+      },
+      {
+        "samples": 5,
+        "influence": 1.6,
+        "welfare": 1.0986122886681098
+      },
+      {
+        "samples": 10,
+        "influence": 1.6,
+        "welfare": 1.6479184330021646
+      }
+    ],
+    "network_nodes": 8,
+    "network_edges": 5,
+    "runtime_seconds": 0.0013934999997218256,
+    "runtime_seconds_total": 0.1346202999993693,
+    "r_feas": {
+      "decision": "CERTIFIED_FEASIBLE",
+      "coverage_estimate": {
+        "0": 0.640625,
+        "1": 0.03125
+      },
+      "welfare_estimate": 1.5555408975298364,
+      "welfare_lower": 1.1046748755827205,
+      "welfare_upper": 2.381765390286023,
+      "samples_per_community": 64,
+      "delta": 0.005555555555555556,
+      "history": [
+        {
+          "samples_per_community": 64,
+          "delta_stage": 0.003377372788077926,
+          "welfare_lower": 1.1046748755827205,
+          "welfare_upper": 2.381765390286023,
+          "decision": "CERTIFIED_FEASIBLE"
+        }
+      ],
+      "seed": 5010
+    },
+    "dataset": "synthetic",
+    "repetition": 0,
+    "network_size_requested": 8,
+    "edge_probability_sweep": 0.2,
+    "peak_traced_memory_bytes": 193144,
+    "community_count": 2
+  }
+]

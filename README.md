@@ -1,122 +1,64 @@
 # ResilientIM
 
-**Resilient Influence Maximization** is a research implementation for studying influence maximization under community-level welfare constraints and uncertainty.
+Research framework for influence maximization under community-level welfare constraints and estimation uncertainty. The code separates exact graph and diffusion semantics from Monte Carlo/RR estimates, heuristic optimization, and confidence-based candidate checks.
 
-> **Development status:** Milestone 1 (project setup) is in progress. This repository currently provides project metadata and a reproducible synthetic graph generator. Diffusion, RR sampling, estimators, confidence procedures, R-FEAS, HFPO, baselines, and experiments are planned work and are not yet implemented. No experimental results or algorithmic guarantees are claimed by this scaffold.
+## Current implementation
 
-## Research motivation
+Implemented: reproducible graph acquisition/preprocessing, community validation/detection, explicit IC probability assignment, unequal-size synthetic SBM generation, IC/live-edge and Monte Carlo simulation, global/community RR estimation, welfare, greedy baselines, HFPO/Pareto variants, adaptive R-FEAS, experiment matrices, independent validation, all 12 figure generators, and a data-driven report generator.
 
-Influence maximization traditionally selects a limited number of seed nodes to maximize expected spread. In community-aware settings, high total spread can coexist with poor outcomes for smaller or less connected groups. ResilientIM is intended to study the trade-off between total influence and a minimum level of community welfare, while accounting for uncertainty in estimates.
+The three named real networks have been acquired and preprocessed, and small pilot outputs are in `results/raw/`. A larger Wiki-Vote pilot and synthetic matrix smoke are also recorded. The full multi-factor study has not been run; the smoke outputs are execution validation, not publication-grade findings. HFPO is a heuristic without a global approximation guarantee.
 
-## Problem formulation
+## Formulation
 
-Let a directed graph be (G=(V,E)), partitioned into disjoint communities (C_1,\ldots,C_m). Under Independent Cascade (IC), each edge ((u,v)) has an activation probability (p_{uv}). For seed set (S), let (A_\infty(S,\omega)) be the final active set in random realization \(\omega\). The intended objective is
+For directed graph (G=(V,E)), IC activation probabilities (p_{uv}), seed budget (K), and fixed partition (C_1,ldots,C_m), let (r_c(S)) be expected normalized coverage of community (c). Welfare is
 
-\[
-f(S)=\mathbb E[|A_\infty(S,\omega)|],\qquad |S|\le K,
-\]
+\[g(S)=\sum_c w_c\log(1+r_c(S)/\eta),\quad w_c\ge0,\eta>0.\]
 
-subject to community welfare
+The target is to maximize expected spread subject to (g(S)\ge\tau) and (|S|\le K). This is aggregate welfare, not a per-community minimum. Community coverage from rooted RR samples is unbiased for a fixed seed set; applying the concave log to estimated coverage is generally downward biased. Fixed candidate concentration bounds do not by themselves cover arbitrary adaptive candidate selection.
 
-\[
-r_c(S)=\frac{\mathbb E[|A_\infty(S,\omega)\cap C_c|]}{|C_c|},\qquad
-g(S)=\sum_{c=1}^{m}w_c\log\left(1+\frac{r_c(S)}{\eta}\right)\ge\tau,
-\]
+## Install and run
 
-where (w_c\ge0), \(\eta>0\), and the weights remain fixed within an experiment. Under IC, expected influence and expected community coverage are monotone submodular. The stated nonnegative weighted sum of nondecreasing concave transforms of coverage is also monotone submodular. This does **not** imply that the complete welfare-constrained problem, or HFPO, inherits the standard cardinality-constrained greedy (1-1/e) guarantee.
+Python 3.10+ is supported. From the repository root:
 
-## Planned algorithm architecture
-
-The intended implementation will combine:
-
-- **IC diffusion** for forward simulation and independent validation.
-- **Community-rooted reverse-reachable (RR) sampling** for scalable coverage and influence estimation. Community-rooted targets sampled uniformly make the community coverage estimator unbiased. Applying the logarithm to estimated coverage yields a plug-in welfare estimator that is generally downward-biased; it will not be described as unbiased.
-- **R-FEAS** (Resilient Feasibility Evaluation) to classify candidates as certified feasible, certified infeasible, or unresolved using confidence bounds and additional samples.
-- **HFPO** (Hybrid Feasibility–Pareto Optimization) to generate welfare-oriented candidates, refine feasibility, complete candidates for influence, and retain non-dominated influence–welfare outcomes. These search choices are heuristics unless a separate proof is established.
-- **Independent validation** using fresh samples not used to generate the candidate pool.
-
-### R-FEAS decision rule (planned)
-
-```text
-for each sampling stage t:
-    estimate community coverage and simultaneous welfare bounds [g_L, g_U]
-    if g_L >= tau: return CERTIFIED_FEASIBLE
-    if g_U < tau:  return CERTIFIED_INFEASIBLE
-    if sample/stage budget is exhausted: return UNCERTAIN
-    extend the existing sample streams and refine
-```
-
-An unresolved candidate is never labeled infeasible. Repeated stages require sequential error allocation; the planned schedule is \(\delta_t=6\delta/(\pi^2t^2)\), which sums to \(\delta\). A union bound over all seed sets of size at most (K) can be conservative. A smaller candidate-pool bound is valid only when that pool is chosen independently of validation samples. Fixed-candidate confidence intervals do not automatically cover adaptively selected candidates.
-
-For fixed candidates, Hoeffding gives \(\epsilon_c=\sqrt{\log(2/\delta_c)/(2\theta_c)}\) for \(\theta_c\) community samples. Clipping \(\hat r_c\pm\epsilon_c\) to \([0,1]\) and applying the increasing welfare transform gives welfare bounds under simultaneous coverage. The plug-in welfare estimate is distinct from those bounds. The planned sufficient allocation scalings, \(\theta_c\propto w_c^{2/3}\) for the stated welfare bound and \(\theta_c\propto |C_c|\) for influence, depend on their continuous relaxation and bound assumptions; integer caps and minimum counts need explicit handling.
-
-## Repository layout
-
-```text
-configs/                 YAML experiment defaults
-data/{raw,processed,synthetic}/  dataset locations (data files are not committed)
-src/resilientim/         installable Python package
-tests/                   mathematical and behavioral tests
-notebooks/               exploratory analysis
-results/{tables,figures,logs}/   generated outputs (not committed)
-```
-
-As the project advances, the package will be organized into graph, diffusion, RR sampling, estimators, algorithms, validation, and experiments modules. Those modules are intentionally absent until their milestones.
-
-## Installation
-
-Python 3.10 or newer is required.
-
-```bash
+```powershell
 python -m venv .venv
-# Windows: .venv\\Scripts\\activate
-# macOS/Linux: source .venv/bin/activate
+.venv\Scripts\Activate.ps1
 python -m pip install -e ".[dev]"
-```
-
-## Quick start: synthetic graph
-
-```python
-from resilientim.graph.synthetic import make_synthetic_graph
-
-graph = make_synthetic_graph(
-    num_communities=3,
-    nodes_per_community=20,
-    within_community_probability=0.12,
-    cross_community_probability=0.02,
-    seed=7,
-)
-print(graph.number_of_nodes(), graph.number_of_edges())
-```
-
-The generator creates a directed stochastic block graph, includes isolated nodes, stores each node's integer community ID in the `community` attribute, and uses a local seeded random generator. It describes graph topology only; it does not simulate diffusion or assign IC probabilities to edges.
-
-## Data and experiments
-
-Synthetic defaults are in `configs/synthetic.yaml`. Real datasets (planned examples: NetHEPT, Epinions, and Wiki-Vote) must be obtained from their authoritative sources and placed in `data/raw/`; this repository does not bundle them or assert dataset statistics. Dataset loaders and preprocessing conventions will be documented when implemented. Experiment commands and CSV/JSON result outputs are planned for a later milestone.
-
-Every future experiment should record dataset and graph dimensions, community sizes, probability configuration, (K), \(\tau\), \(\eta\), welfare weights, sampling parameters, random seed, and algorithm version. Results should be independently validated and not inferred from a single run.
-
-## Tests
-
-```bash
+python -m resilientim run --config configs/default.yaml --out results/tables
+python -m resilientim download --url https://snap.stanford.edu/data/wiki-Vote.txt.gz --out data/raw/wiki-Vote.txt.gz
+python -m resilientim preprocess --input data/raw/wiki-Vote.txt.gz --out data/processed/wiki-vote.json --directed --probability-model degree
+python -m resilientim download --url https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/weic-graphdata.zip --out data/raw/weic-graphdata.zip
+python -m resilientim extract --archive data/raw/weic-graphdata.zip --member hep.txt --out data/raw/nethept.txt
+python -m resilientim preprocess --input data/raw/nethept.txt --skip-lines 1 --out data/processed/nethept.json --undirected --bidirect-undirected --probability-model degree
+python -m resilientim visualize --results results/tables/experiment.json --out results/figures/influence.png
+python -m resilientim evaluate --results results/tables/experiment.json
+python -m resilientim matrix --config configs/experiments.yaml --out results/matrix/full
+python -m resilientim visualize-all --results results/matrix/full/matrix.json --out results/figures/full
+python -m resilientim report --results results/matrix/full/matrix.json --out results/reports/full.md
 pytest -q
 ```
 
-Milestone 1 tests cover synthetic graph parameter validation, community partitioning, and reproducibility. Statistical and algorithmic tests will be added with their corresponding implementations.
+The small synthetic default uses constant IC probabilities explicitly. Edit YAML values to run a different seeded graph. The runner writes observed outputs to `experiment.json` and scalar summaries to `experiment.csv`.
 
-## Limitations and research integrity
+## Data and probability policy
 
-This setup milestone is not an experimentally validated framework. No baseline performance, runtime improvement, dataset statistic, or HFPO approximation guarantee is asserted. Candidate generation and Pareto search are intended as heuristics. A greedy cover exceeding (K) cannot establish infeasibility; a candidate exactly at the threshold may remain unresolved; and confidence procedures must account for adaptivity and repeated looks.
+`load_edge_list` supports explicit columns, header-line skipping, and directedness, including gzip input. Dataset weights are stored as `raw_weight`, never treated as probabilities implicitly. `assign_probabilities` supports a constant, validated weight attribute, weighted-cascade degree rule (1/d_{in}(v)), or seeded uniform assignment. Undirected inputs are not silently made directed (or vice versa). Self-loops are removed by preprocessing by default; duplicate handling is explicit. `--bidirect-undirected` creates both arcs from an undirected input when the directed IC model is desired. See `configs/datasets.yaml` for source pages and preprocessing notes. Downloads write a SHA-256 and retrieval timestamp sidecar.
 
-## Planned next steps
+Community detection offers Louvain on an undirected projection or weakly connected components; the graph used for diffusion remains directed. No community labels are fabricated as ground truth. Record and hold a partition fixed across compared algorithms.
 
-1. Implement and verify IC simulation and live-edge/RR sampling on hand-checkable graphs.
-2. Add estimators, sample allocation, and confidence bounds with statistical validation.
-3. Implement sequential R-FEAS and unresolved-candidate handling.
-4. Implement HFPO candidate generation, influence completion, and Pareto filtering.
-5. Add baselines, independent experiments, ablations, and research visualizations.
+## Algorithms and statistical limits
 
-## Citation
+- IC follows outgoing edges and one independent attempt per newly active node-edge pair. Live-edge graphs use the equivalent independent retention representation.
+- Global RR targets are uniform over all nodes; community RR targets are uniform within the named community.
+- Welfare-first greedy can fail to find a feasible seed set without proving infeasibility. Standard (1-1/e) greedy claims apply only to monotone submodular maximization under a cardinality constraint with an exact oracle; they do not automatically apply to the welfare-constrained problem.
+- Influence completion has the conditional (1-1/e) guarantee for additional gain from a fixed feasible start under exact marginal influence values.
+- R-FEAS uses a summable stage-wise error allocation for repeated looks at one fixed candidate. If the candidate was selected adaptively, use independent validation and divide the error budget across the predeclared candidate family. Unresolved candidates remain unresolved. Welfare certification does not certify influence rankings.
+- Optimization and validation seeds are distinct. Validation estimates are empirical, not exact expected values.
 
-Citation placeholder — replace with the final paper citation when available.
+## Package map
+
+`graph/` loaders, preprocessing, communities, probability rules, and synthetic SBM; `diffusion/` IC and live-edge; `sampling/` RR generation and estimators; `objectives/` welfare; `optimization/` greedy/HFPO/Pareto; `resilience/` R-FEAS; `evaluation/` experiment runner; `visualization/` plot generation.
+
+## Reproducibility and limitations
+
+Record dataset source/version and retrieval date, graph size/directedness, partition method and resolution, probability model, weights, η, τ, K, all sample budgets and random seeds, validation trials, runtime, and algorithm version. `matrix` runs parameter sweeps and repetitions, stores raw rows plus mean/standard deviation summaries, and measures peak traced Python allocations. Welfare-based algorithms use a configurable degree-screened candidate pool on large graphs; its size is recorded for each run. Increase sample budgets and repetitions before making research conclusions. See `docs/` and `DEVELOPMENT_LOG.md` for details and current status.

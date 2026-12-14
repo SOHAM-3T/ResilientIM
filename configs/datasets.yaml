@@ -1,0 +1,27 @@
+# External benchmark provenance. Downloads are opt-in through `resilientim download`.
+# These are topology sources; they do not define IC activation probabilities.
+epinions:
+  page: https://snap.stanford.edu/data/soc-Epinions1.html
+  download_url: https://snap.stanford.edu/data/soc-Epinions1.txt.gz
+  directed: true
+  format: whitespace edge list, first two columns
+  probability_model: weighted_cascade_or_configured_constant
+wiki_vote:
+  page: https://snap.stanford.edu/data/wiki-Vote.html
+  download_url: https://snap.stanford.edu/data/wiki-Vote.txt.gz
+  directed: true
+  format: whitespace edge list, first two columns
+  probability_model: weighted_cascade_or_configured_constant
+nethept:
+  source_page: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/weic-graphdata.zip
+  download_url: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/weic-graphdata.zip
+  archive_member: hep.txt
+  reported_shape: 15233 nodes; the archive header reports 58891 edge records before duplicate-pair and self-loop preprocessing.
+  header_lines: 1
+  preprocessing: Skip the count header, deduplicate reciprocal undirected pairs, remove self-loops, then explicitly bidirect for IC.
+  directed: false
+  conversion_for_ic: Explicitly bidirect undirected coauthorship edges during preprocessing if using the directed IC implementation.
+
+# Following commands after acquisition produce ready graph_json files:
+# python -m resilientim preprocess --input data/raw/soc-Epinions1.txt.gz --out data/processed/epinions.json --directed --probability-model degree
+# python -m resilientim preprocess --input data/raw/wiki-Vote.txt.gz --out data/processed/wiki-vote.json --directed --probability-model degree

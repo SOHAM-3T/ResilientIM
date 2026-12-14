@@ -8,8 +8,19 @@ welfare:
 confidence:
   delta: 0.05
 sampling:
-  initial_rr_samples_per_community: 100
-  max_rr_samples_per_community: 10000
+  initial_rr_samples_per_community: 64
+  max_rr_samples_per_community: 4096
   refinement_factor: 2.0
+  rr_samples: 500
 validation:
   monte_carlo_simulations: 1000
+probabilities:
+  model: constant
+  value: 0.1
+dataset: synthetic
+graph:
+  num_communities: 3
+  nodes_per_community: 20
+  within_community_probability: 0.12
+  cross_community_probability: 0.02
+  seed: 7

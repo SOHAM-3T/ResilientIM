@@ -1,0 +1,20 @@
+base:
+  dataset: synthetic
+  seed: 7
+  seed_budget: 2
+  graph:
+    num_communities: 2
+    nodes_per_community: 5
+    within_community_probability: 0.2
+    cross_community_probability: 0.05
+  probabilities: {model: constant, value: 0.1}
+  welfare: {threshold: 0.2, eta: 0.05, weights: null}
+  sampling: {rr_samples: 10, initial_rr_samples_per_community: 5, max_rr_samples_per_community: 10}
+  validation: {monte_carlo_simulations: 10}
+  monte_carlo_candidate_pool: 10
+  welfare_candidate_pool: 10
+  monte_carlo_greedy_trials: 3
+sweep_groups:
+  - name: smoke
+    sweeps: {seed_budgets: [1, 2], network_sizes: [10, 12]}
+repetitions: 1

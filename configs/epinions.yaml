@@ -1,4 +1,15 @@
-# Dataset adapter and benchmark are planned. Supply and preprocess the data separately.
+# Real-network pilot. Requires the opt-in download and preprocessing commands in README.md.
 dataset: epinions
-source_path: data/raw/epinions.txt
-seed_budget: 50
+graph_json: data/processed/epinions.json
+seed: 73
+seed_budget: 5
+monte_carlo_candidate_pool: 40
+monte_carlo_greedy_trials: 10
+welfare:
+  threshold: 0.5
+  eta: 0.05
+  weights: null
+sampling:
+  rr_samples: 50
+validation:
+  monte_carlo_simulations: 20

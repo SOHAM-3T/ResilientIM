@@ -13,6 +13,7 @@ def make_synthetic_graph(
     within_community_probability: float,
     cross_community_probability: float,
     seed: int,
+    community_sizes: list[int] | None = None,
 ) -> nx.DiGraph:
     """Create a directed stochastic block graph with an explicit community partition.
 
@@ -43,8 +44,12 @@ def make_synthetic_graph(
     """
     if num_communities <= 0:
         raise ValueError("num_communities must be positive")
-    if nodes_per_community <= 0:
+    if community_sizes is None and nodes_per_community <= 0:
         raise ValueError("nodes_per_community must be positive")
+    if community_sizes is not None and (
+        len(community_sizes) != num_communities or any(size <= 0 for size in community_sizes)
+    ):
+        raise ValueError("community_sizes must contain one positive size per community")
     for name, probability in (
         ("within_community_probability", within_community_probability),
         ("cross_community_probability", cross_community_probability),
@@ -54,18 +59,20 @@ def make_synthetic_graph(
     if not isinstance(seed, int):
         raise TypeError("seed must be an integer")
 
+    sizes = community_sizes or [nodes_per_community] * num_communities
     graph = nx.DiGraph(
         generator="directed_stochastic_block",
         seed=seed,
         num_communities=num_communities,
         nodes_per_community=nodes_per_community,
+        community_sizes=sizes,
         within_community_probability=within_community_probability,
         cross_community_probability=cross_community_probability,
     )
     community_of = {}
     for community in range(num_communities):
-        start = community * nodes_per_community
-        for node in range(start, start + nodes_per_community):
+        start = sum(sizes[:community])
+        for node in range(start, start + sizes[community]):
             community_of[node] = community
             graph.add_node(node, community=community)
 

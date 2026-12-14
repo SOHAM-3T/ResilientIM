@@ -1,0 +1,29 @@
+base:
+  dataset: synthetic
+  graph:
+    cross_community_probability: 0.1
+    nodes_per_community: 3
+    num_communities: 2
+    within_community_probability: 0.3
+  probabilities:
+    model: constant
+    value: 0.2
+  sampling:
+    rr_samples: 10
+  seed: 2
+  seed_budget: 1
+  validation:
+    monte_carlo_simulations: 5
+  welfare:
+    eta: 0.05
+    threshold: 0.1
+repetitions: 1
+sweeps:
+  network_sizes:
+  - 6
+  - 8
+  rr_samples:
+  - 10
+  seed_budgets:
+  - 1
+  - 2
